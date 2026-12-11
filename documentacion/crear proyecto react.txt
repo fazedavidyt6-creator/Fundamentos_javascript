@@ -1,0 +1,8 @@
+crear proyecto react
+npm create vite@latest new-proyect -- --template react
+cd new-proyect
+npm install react-router-dom
+npm run dev
+
+ayudas
+* h + enter
